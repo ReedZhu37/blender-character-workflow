@@ -1,0 +1,86 @@
+{
+  "blender-asset-qa": {
+    "repository": "EL4CTEO/blender-skills",
+    "revision": "164b01d081a3a45920402b527c0dddb4b02a3b14",
+    "license": "MIT",
+    "path": "skills/blender-asset-qa",
+    "sha256": {
+      "agents/openai.yaml": "837f2e55d91f10055cf7704fac247527306aaa55d071d7da97f77b172892923a",
+      "scripts/_bpyx.py": "9f7934d3cc15d8da31c0a737290fab3e18fa0b64f11f3aba2c4c68a629f281bc",
+      "scripts/qa_check.py": "fa5302032db176530b5e685a896f6fabecd1b3af409dc6fa2ee32baa6b1b8614",
+      "scripts/review_shots.py": "4abf32b5926fc78097d2a252afac55dcbfbe200eabd471b669dbfed957bde703",
+      "SKILL.md": "9cb0a903481c70125296b768ece894d1d5970c678f5e022eadd65bd162aa03be"
+    }
+  },
+  "blender-clothing": {
+    "repository": "EL4CTEO/blender-skills",
+    "revision": "164b01d081a3a45920402b527c0dddb4b02a3b14",
+    "license": "MIT",
+    "path": "skills/blender-clothing",
+    "sha256": {
+      "agents/openai.yaml": "233833d8074ed4b665144f08aadaac23fdb320de0b172c45eee21613fa4b289f",
+      "scripts/_bpyx.py": "9f7934d3cc15d8da31c0a737290fab3e18fa0b64f11f3aba2c4c68a629f281bc",
+      "scripts/garment.py": "01f2f7905c5f643100724c778d85453da2090c87f8258c1786407a7d3a811550",
+      "SKILL.md": "fbacb512a28046b1939ac6322d1b5be8d6126bee9e48c9be19350e21c36099ab"
+    }
+  },
+  "blender-core": {
+    "repository": "EL4CTEO/blender-skills",
+    "revision": "164b01d081a3a45920402b527c0dddb4b02a3b14",
+    "license": "MIT",
+    "path": "skills/blender-core",
+    "sha256": {
+      "agents/openai.yaml": "3025678f5cd3e031e3c4b80ef4ca4e2416e849e3977fbf3a4a01e810ffce1dbe",
+      "references/api-changes-5x.md": "8903912b6bda5e40e5c84debb422d907719b138f584910ae30c1fa1ad3910d5d",
+      "references/bpy-patterns.md": "db076119575c59102a916e5cfa24e082fc271e043b6e45acbd505aaa311891ae",
+      "references/workflows.md": "47a94e3b46a2a8e2652b4da956807837ad075acfda3245ed9013cda85b0d7027",
+      "scripts/_bpyx.py": "9f7934d3cc15d8da31c0a737290fab3e18fa0b64f11f3aba2c4c68a629f281bc",
+      "scripts/env_report.py": "56dd4bc57d19ccadebd08b78b441deb66c64347e6a2a8dce5d7c178b110175ea",
+      "scripts/run_in_blender.py": "6f78a6a3e5ce57bee08ce928d38b4db31a9de4fa54c318505aa1195eb90e8de7",
+      "scripts/skill_aliases.txt": "8eb684272aed2a1a77dd64d4f1fb06bab6eea1707ee60b0376f47c3c4447c7aa",
+      "SKILL.md": "e4e0b1a2f5a65da6f0668643ad5cc184261282f9df9c0c77aedf55fc487a60d8"
+    }
+  },
+  "scenario-blender-expert": {
+    "repository": "scenario-labs/skills",
+    "revision": "ba5474f9524b504f77834029e88bc6eac863325d",
+    "license": "MIT",
+    "path": "skills/dcc/blender/scenario-blender-expert",
+    "sha256": {
+      "references/blender-5.2-deltas.md": "a62d17344b968501b46f333ddc9badb8ebdb6c8a23cc1be32c07aff0d85d909d",
+      "references/bpy-reliability.md": "d5b138c58fc66fe6bb1709cfd1748d5ceb959bd8e7b34460e4ca9a622af698f9",
+      "scripts/bx_audit.py": "f04532d53a337e21f26b794735747f3e949256b8583b5b32469f77c53d22eaab",
+      "scripts/bx_gui.py": "d5c020f27d2714f7f773da30cfa190017be453a621bb45f1eccececa3a33d60c",
+      "scripts/bx_review.py": "5b274739b2a8ed26b3fe144e0d6ed15e51aee8e52b2852b51d5f6f464e939106",
+      "SKILL.md": "f7041b37f713e1e0942ce8b60f08d6f771d9ad19e27f8231f9ff487ec1ced843"
+    }
+  },
+  "scenario-blender-retopology": {
+    "repository": "scenario-labs/skills",
+    "revision": "ba5474f9524b504f77834029e88bc6eac863325d",
+    "license": "MIT",
+    "path": "skills/dcc/blender/scenario-blender-retopology",
+    "sha256": {
+      "references/critique.md": "95fa8d3c6be6e760521f904f34e3db63690c1afaad8759b31ea6922bd7ed0ad1",
+      "references/expert-notes.md": "3d89481d68b64c49839ecde97fc87fabce224381de493e399500892fdfcd8b31",
+      "references/procedures.md": "0350751a8985e3606c2287ae0f1aea3c21790f62617c190e5b4d449dc9736b97",
+      "references/sources.md": "cf814b8cf4ac66328681b8e2ab7ef2468ec3ddbdb25c7c8105920c915511c446",
+      "scripts/bx_retopo.py": "81bc2063c7c9ebe69c80b54041d1b70ce7c2fd47538a1d475cc0943f785f3266",
+      "SKILL.md": "2578f4de892cd107df8aefa8892ccf1b348a1720a6ae2e9798b6ae0120362f08"
+    }
+  },
+  "scenario-blender-uv-baking": {
+    "repository": "scenario-labs/skills",
+    "revision": "ba5474f9524b504f77834029e88bc6eac863325d",
+    "license": "MIT",
+    "path": "skills/dcc/blender/scenario-blender-uv-baking",
+    "sha256": {
+      "references/critique.md": "d056073cab49930d4029878ee04e4c33fbbd382311893e8cba8ee905f59fa5c9",
+      "references/expert-notes.md": "d3d9ee3e33a5e6ce1faff9cbb99bbf9032b5e63159e899fae9bf61f07df80b03",
+      "references/procedures.md": "e11de11d218bdad29230c87a724dc58ab17b50cb2f9c4d2d897b29d57c3a890a",
+      "references/sources.md": "0003089cb12c626b0a4fb85a49222917f4beebda7b67ad85872c1ec11f2ae7b8",
+      "scripts/bx_uvbake.py": "fea0c2ebaf3a82897e28750afdea613d96949ca0dc018db8c3f88bb023a04451",
+      "SKILL.md": "46896959cd9220989eae6ec253c19c8733d5dd587011ccda7f75ddd11a288a61"
+    }
+  }
+}

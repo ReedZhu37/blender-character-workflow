@@ -1,0 +1,11 @@
+/runs/
+/.local/
+*.blend[0-9]*
+*.pyc
+__pycache__/
+.env
+.env.*
+.vscode/
+.DS_Store
+Thumbs.db
+

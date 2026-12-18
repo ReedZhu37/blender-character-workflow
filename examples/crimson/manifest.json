@@ -1,0 +1,246 @@
+{
+  "baseline/E4-Compare.png": {
+    "sha256": "d1fbf95cc9e4798aaf55432999d4293fa2718f06a75b2b18b8750764956df16d",
+    "bytes": 1008160
+  },
+  "baseline/E4-Hero.png": {
+    "sha256": "97e6919c1c126ee86a9e9c5160bf02dea29e7bee53aa2564076e06eb4a12b97b",
+    "bytes": 2170520
+  },
+  "baseline/E4-Motion.png": {
+    "sha256": "9310a3e95027cc77c1b72d49efee9dc71b2b0eae1a046ee5b129f249001eb828",
+    "bytes": 1198779
+  },
+  "baseline/E4-Topology.png": {
+    "sha256": "470e5b580110460c367b78e1974c2aa78ab8981a20b44aeff63839279985665c",
+    "bytes": 5935356
+  },
+  "concept/front.png": {
+    "sha256": "0ed4cf712c0c6fe4a35c9a1d476947077069438bdacf32fb932c909790bd4b09",
+    "bytes": 617279
+  },
+  "concept/pose.png": {
+    "sha256": "52a8b3eb82bf42f3bb04433990651e55ae5832d588e611d963a7859e1964722a",
+    "bytes": 312499
+  },
+  "rig/Quinn-review.blend": {
+    "sha256": "3389317c54cc7fdb93f4d417bb446c00c5950a54ed225489ae342741cbb10459",
+    "bytes": 3432944
+  },
+  "targets/head-profile.png": {
+    "sha256": "78252df9e1040f86b96adb15da3bbb3dca228999e5281707878601ac1bb6abef",
+    "bytes": 354356
+  },
+  "targets/head-three-quarter.png": {
+    "sha256": "695ff6b804b242d98c58ee3a1dac0790b888449a38dbbd92e525b29fbbf1a2c6",
+    "bytes": 374239
+  },
+  "tripo/C4.fbx": {
+    "sha256": "ea5a15c0b2e72e38fe747a8043300ae6c2a977dc34568c5dd90c623af4251616",
+    "bytes": 912012
+  },
+  "tripo/F1.glb": {
+    "sha256": "91384363f5c7c70b1523e0c3e6d0a04bd387dcb21345faf3e7574cda722864b6",
+    "bytes": 6832316
+  },
+  "tripo/TB1.glb": {
+    "sha256": "d5d7a01b6043e37ca6d11cea464b7faf4673df1974057dcd6de668e976debd0e",
+    "bytes": 8299680
+  },
+  "tripo/TH1.glb": {
+    "sha256": "66de4bd1c4e5a88fcc61bbeff53a711d20b6a9bb2fd8f014b41b4443c7168a33",
+    "bytes": 12205468
+  },
+  "tripo/TI1.glb": {
+    "sha256": "25b3ed6fa43dbbade5ce93c3dc31148180b78b0ebf02d3e75685bd4f4ca378a0",
+    "bytes": 8338436
+  },
+  "tripo/TJ1.glb": {
+    "sha256": "952463069ac50c185264850e29dc7e3a0c1a1847f03da07e9d21191696eae746",
+    "bytes": 11493692
+  },
+  "tripo/TL1.glb": {
+    "sha256": "6560e99a1dbb935888246386450e1adbed6ab4d72643a54d859a879126f7b93d",
+    "bytes": 5653556
+  },
+  "tripo/TP1.glb": {
+    "sha256": "b3adcd770f7912371df3a4fbfe128cd85c5ab10e742311eaf711c7fb9bef1c7a",
+    "bytes": 13574308
+  },
+  "views/b/back.png": {
+    "sha256": "ea70a63a3c766ca4b3df6e2ec1412cb4de2839cb1a0891cd5bf05aa9549d12f9",
+    "bytes": 1334375
+  },
+  "views/b/front.png": {
+    "sha256": "37988bd52a5a4efdae2600db699c89aea96ac58b17fb99c907729839d23686cc",
+    "bytes": 1365408
+  },
+  "views/b/left.png": {
+    "sha256": "687623bf4662520c2548352c5252395a97187a10777014887247b243cd9d50fd",
+    "bytes": 1354999
+  },
+  "views/boot_l/back.png": {
+    "sha256": "c6abdece6176ac3a771ce37b984b0f1287126c3c049d7eef95bd6578bf2f314e",
+    "bytes": 1416508
+  },
+  "views/boot_l/front.png": {
+    "sha256": "f143ca1936789740fddd66c2efe18c71cd9b014e60c5998b31592b15570e3263",
+    "bytes": 1341286
+  },
+  "views/boot_l/left.png": {
+    "sha256": "f929611bf63c037a815b7faa421cdc4f5234339763890924fc33bf032aa6e3b8",
+    "bytes": 1325363
+  },
+  "views/boot_r/back.png": {
+    "sha256": "ac18cfd07926a9511374883f5f48ce834096d1ecaa3dec14a4d3e49399cef155",
+    "bytes": 1313777
+  },
+  "views/boot_r/front.png": {
+    "sha256": "c3e0497cc29558d5d4ea2e25945a6c2bb63759d0bda755417dba156269cbf59e",
+    "bytes": 1331246
+  },
+  "views/boot_r/right.png": {
+    "sha256": "5836c0cb987a17be1e36ba579dc385598f07f3ed998e1978f75a3ecbc7c2fcb9",
+    "bytes": 1345535
+  },
+  "views/c/back.png": {
+    "sha256": "f991fd9c167b8edfe13446bcd5023809939acc5755f5ef4e3f9bef65cabb4748",
+    "bytes": 1347255
+  },
+  "views/c/front.png": {
+    "sha256": "3548088fac4e3dd751ed13a68d5b49b8692c5a59cca861aeed1aa695a4c39776",
+    "bytes": 1390251
+  },
+  "views/c/left.png": {
+    "sha256": "6e2b3a8f0cf97bf11fee19fec42b63cc2a30094ca6a08b9964b3b65860779b41",
+    "bytes": 1535540
+  },
+  "views/detail/chest.png": {
+    "sha256": "1b3bbb6f9592528dab0d3e4e34587a2dd522d2c1452251c6419ce4d29da9b10e",
+    "bytes": 1426051
+  },
+  "views/f/back.png": {
+    "sha256": "fada36b1c0f8024a08f25b0eb1bf863a7768671b0e1d5c4bfead4d17dfcdc00a",
+    "bytes": 1390001
+  },
+  "views/f/left.png": {
+    "sha256": "833ba5a08d78a5acbf12f43696da8f232f7aaed20d775e6f1437de31a5211d63",
+    "bytes": 1289732
+  },
+  "views/f/right.png": {
+    "sha256": "c678b59fc1b5a1b800fb6ab39bb6b767e03e2bbf7d90c96fd94df194046234ce",
+    "bytes": 1326386
+  },
+  "views/fit/leg.png": {
+    "sha256": "603a6f8c62843301b18938ac320a3caf19a4dc5b679dc34c8eb3dbae804c8735",
+    "bytes": 1368484
+  },
+  "views/fit/shoulder.png": {
+    "sha256": "611bac82c0bf0e2458faa1d0c268372b17b9f46e681641865c0fc9d8f922736e",
+    "bytes": 1490441
+  },
+  "views/glove/back.png": {
+    "sha256": "e698aeab68858dc2a95848064e4f64ed60ffa93292c1963c5f2c1336733c385b",
+    "bytes": 1339627
+  },
+  "views/glove/front.png": {
+    "sha256": "3d6909f55219faff1d230878a5758c2e29069be8907c31ca5979024eed33224b",
+    "bytes": 1345512
+  },
+  "views/glove/left.png": {
+    "sha256": "b6244ca6ab0539a2d96f6f72e5f6db5057c09afce4adbc333ba3f1eaf5588120",
+    "bytes": 1396896
+  },
+  "views/guard/back.png": {
+    "sha256": "4b4198f289d0e5a50464ab93380e4bc97fa6437fa95d82a3fce0dd46a5556a97",
+    "bytes": 1372911
+  },
+  "views/guard/front.png": {
+    "sha256": "4f39a1a21d1ff059b927a274d82f0d7fed75ea2065d1cb9f6e2ae16cff306fd4",
+    "bytes": 1375485
+  },
+  "views/guard/inside.png": {
+    "sha256": "d829a3c3d251c8a87d38c20763de789d3e8938524b465fb369cf0c9432b390d1",
+    "bytes": 1496965
+  },
+  "views/guard/left.png": {
+    "sha256": "4c127e1e077e856587859d905178d38ed320fee96008a088e6adc0d6a03fcae6",
+    "bytes": 1476133
+  },
+  "views/h/back.png": {
+    "sha256": "f2135b55ee87d39d9b78480938d395dd623d51ec5b5188a4a98dadc6daa327bb",
+    "bytes": 1398937
+  },
+  "views/h/front.png": {
+    "sha256": "113e6dc5864bca47828646023fa3d1f7685b8a00db320933ca4d29ede8ba062f",
+    "bytes": 1441233
+  },
+  "views/h/left.png": {
+    "sha256": "5f499230c16db16cd8cd1dca1ecd053911bb5d76fbef4f6e10a3afbc6110cb4f",
+    "bytes": 1409792
+  },
+  "views/inner/back.png": {
+    "sha256": "e7bacbd7427fe295ea3eb4b317ddbad7ffd40b2156564af8dbdcfadfc207e37c",
+    "bytes": 1389294
+  },
+  "views/inner/front.png": {
+    "sha256": "f2c46a7945818ae363b9d7f046f7aa78bbb9fb1a61f40af13e51c8ff0d0e57e8",
+    "bytes": 1408104
+  },
+  "views/inner/left.png": {
+    "sha256": "4069038ce857f9e0c4c6376e5c42433179ea516377f8096d5a133bfc56852d54",
+    "bytes": 1424585
+  },
+  "views/j/back.png": {
+    "sha256": "c918c4f614fe57c611220b1d6c38226c924acdfd2ab860d4850b98929cecc4df",
+    "bytes": 1317835
+  },
+  "views/j/front.png": {
+    "sha256": "dca5cb394891e15afdcf6344b46c280741bd76e2e8a108e915b99d46e129fa5c",
+    "bytes": 1366686
+  },
+  "views/j/left.png": {
+    "sha256": "f6594ca38dce45a320b885e49566922e39e7ac9dba53bef18228a097e8b9b29e",
+    "bytes": 1312247
+  },
+  "views/n/front.png": {
+    "sha256": "ce7db2e99a6edb82f2f7856b98174966527007a3f183f61083bb37fac00fe30b",
+    "bytes": 1451502
+  },
+  "views/pack/back.png": {
+    "sha256": "65671cc7cebfcbfed348ba7da5d599fa4b0776fa57bc5544599eb3d6eec4766c",
+    "bytes": 1371728
+  },
+  "views/pack/front.png": {
+    "sha256": "0d22278a5adc4f53bed58e13e06ab99a46d26e024f256c99e50117e6cea72718",
+    "bytes": 1385661
+  },
+  "views/pack/left.png": {
+    "sha256": "efbe1a06e80842866a21e30b8c3562c7ce639180db8c38719da3cb62b0295425",
+    "bytes": 1334036
+  },
+  "views/rim/back.png": {
+    "sha256": "aeae8bb67daa2ebcced74ea9560736afd99cfe438f811b7b643387ba626e6294",
+    "bytes": 1449676
+  },
+  "views/rim/front.png": {
+    "sha256": "1a3555812f9eef219242cb6f0d56eda4b52c2da90433311f4808edd57f7c63e6",
+    "bytes": 1390970
+  },
+  "views/rim/left.png": {
+    "sha256": "a135e50d9259de1c048fb05d3ed57ed93f18e1f4193733a6317654c79467de28",
+    "bytes": 1464896
+  },
+  "views/tab/back.png": {
+    "sha256": "8349febdbbb807367949d8b82c5c36914dbec9f4275b95d333fe98ad2ca6891d",
+    "bytes": 1342448
+  },
+  "views/tab/front.png": {
+    "sha256": "ec06503bc2349b6c71295288214e458cb81b8cf623f7e668d3912781106edbd1",
+    "bytes": 1410976
+  },
+  "views/tab/left.png": {
+    "sha256": "5d81bebd19df2578f11787bed218ec0e193504c65ab54ffe5464d885abf69cd4",
+    "bytes": 1407997
+  }
+}

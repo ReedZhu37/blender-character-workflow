@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.blend binary
+*.fbx binary
+*.glb binary
+*.png binary
+.agents/skills/** -text
+notices/** -text
+
