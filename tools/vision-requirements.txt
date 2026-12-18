@@ -1,0 +1,5 @@
+# Optional image analysis, tested with CPython 3.14 on Windows x64
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+scipy==1.18.1

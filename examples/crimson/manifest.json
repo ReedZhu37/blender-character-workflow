@@ -1,20 +1,4 @@
 {
-  "baseline/E4-Compare.png": {
-    "sha256": "d1fbf95cc9e4798aaf55432999d4293fa2718f06a75b2b18b8750764956df16d",
-    "bytes": 1008160
-  },
-  "baseline/E4-Hero.png": {
-    "sha256": "97e6919c1c126ee86a9e9c5160bf02dea29e7bee53aa2564076e06eb4a12b97b",
-    "bytes": 2170520
-  },
-  "baseline/E4-Motion.png": {
-    "sha256": "9310a3e95027cc77c1b72d49efee9dc71b2b0eae1a046ee5b129f249001eb828",
-    "bytes": 1198779
-  },
-  "baseline/E4-Topology.png": {
-    "sha256": "470e5b580110460c367b78e1974c2aa78ab8981a20b44aeff63839279985665c",
-    "bytes": 5935356
-  },
   "concept/front.png": {
     "sha256": "0ed4cf712c0c6fe4a35c9a1d476947077069438bdacf32fb932c909790bd4b09",
     "bytes": 617279
@@ -26,14 +10,6 @@
   "rig/Quinn-review.blend": {
     "sha256": "50bc914f5f73596e581b8d13c5c413e4f22a1aa623a082d2e08a2626fb2379a0",
     "bytes": 3434054
-  },
-  "targets/head-profile.png": {
-    "sha256": "78252df9e1040f86b96adb15da3bbb3dca228999e5281707878601ac1bb6abef",
-    "bytes": 354356
-  },
-  "targets/head-three-quarter.png": {
-    "sha256": "695ff6b804b242d98c58ee3a1dac0790b888449a38dbbd92e525b29fbbf1a2c6",
-    "bytes": 374239
   },
   "tripo/C4.fbx": {
     "sha256": "ea5a15c0b2e72e38fe747a8043300ae6c2a977dc34568c5dd90c623af4251616",

@@ -1,42 +1,35 @@
-# Blender 角色建模工作流
+# Blender 角色建模实验
 
-从原画和三维参考出发，重建可编辑、可换装、能在游戏里运动的角色。**原画定角色，Tripo 提供体积观察，最终网格与材质在 Blender 里制作。** 本仓库以 Crimson 为例，已准备好参考、工具和动作基准，等待第一次完整验证。
+在 Blender 中制作可编辑、能换装和播放动作的游戏角色。给定原画和可选三维参考，从图上独立判断结构，建模、展开 UV、绘制、装配并验收。工作区包括一个输入样例、仓库级技能和并行任务工具。
 
-[夜间任务单](NIGHT_RUN.md) · [工序与验收](docs/workflow.md) · [6 个 Skill](docs/skills.md) · [样例目录与来源](examples/crimson/README.md) · [复盘模板](docs/review.md)
+## 从这里开始
 
-![Crimson 动作参考。图中为上版 E4，供对照](examples/crimson/baseline/E4-Motion.png)
+在全新目录中打开仓库。只向新会话提供下面这行任务。
 
-*上图是上一版 E4 的动作参考。新流程的成品需要在下一次运行中制作。*
-
-## 今晚交给新会话
-
-用 Codex 打开仓库根目录，发下面这段话即可。首次打开私有仓库需要当前用户拥有读取权限。
-
-> 请执行 NIGHT_RUN.md，使用 Crimson 现有参考，在 Blender 中从头完成首轮角色重建、换装和动作验收。按阶段保存，明早给我工程、对照图、自动检查结果和未完成项。不要停在环境检查或只交灰模。
-
-## 拉取与自检
-
-本机已验证 Python 3.14、Blender 5.2 LTS。建议 Python 3.10+。预检只用系统 Python 标准库与 Blender 自带模块。六个技能随仓库放入 `.agents/skills/`，无需另外全局安装。也可直接阅读其中的 SKILL.md。
+> 执行 NIGHT_RUN.md，完成样例角色并交付工程、检查证据和技能使用报告。
 
 ```powershell
-gh repo clone ReedZhu37/blender-character-workflow
+gh repo clone ReedZhu37/blender-character-workflow -- --depth 1 --single-branch
 Set-Location blender-character-workflow
-python tools/prepare.py --deep
+python tools/prepare.py --run trial01
 ```
 
-工具会寻找本机 Blender 5.2。可用 `--blender` 或环境变量 `BLENDER_EXE` 指定路径。只核对文件可运行 `python tools/prepare.py --files-only`。每次真正开工时分配新 ID，例如下面的命令。
+最后一条命令只创建实验和两张原画的工作副本。已运行过就让新会话继续同一 ID。代码不会自行决定美术方案。Codex 可直接从第一阶段开始，按 [任务单](NIGHT_RUN.md) 组织多个独立作业。
 
-```powershell
-python tools/prepare.py --deep --run crimson-01
-```
+| 阶段 | 输入与产物 |
+|---|---|
+| 读图 | 先看两张原画，识别独立构件和绘制项，写计划并冻结 |
+| 理解结构 | 只为需要建模的条目查粗模，记录截面、连接、空间关系和建模方案 |
+| 制作 | 分发任务，按接口并行建模、绘制与自检 |
+| 集成 | 独立装配，检查换装、变形和材质，必要时退回责任人 |
+| 交付 | 重新打开成品，输出证据和可复盘记录 |
 
-- 看到 `PREFLIGHT_OK` 表示准备完毕。命令只生成起始工程与自检记录，后续造型由 Agent 执行。
-- `runs/crimson-01/00_start.blend` 内有原骨架和空的部件集合。本机如有匹配的个人研究模板也会载入头部。用 `--no-template` 强制从零做头。参考模型只进一次性场景。
-- `runs/crimson-01/preflight.json` 记录参考导入、模板来源类型和实际动作评估。重复 ID 不会覆盖旧实验。
-- 多台机器上，个别参考素材不应随工作文件流出。见 [样例说明](examples/crimson/README.md)。素材是私人研究样例，不能按技能的 MIT 许可再分发。
+[工序与数据格式](docs/workflow.md) · [并行分工](docs/parallel.md) · [技能目录](docs/skills.md) · [报告模板](docs/review.md)
 
-## 用 Git 留下可复现的过程
+## 环境和版本
 
-`main` 保存经核实的工作流、固定版本的工具和不可变样例。新实验用独立分支，如 `experiment/crimson-01`。建议将可重放脚本、使用参数、检查报告与精选对照图放进 `experiments/<ID>/`。大体积 Blender 中间工程、临时贴图、本地模板与日志在被忽略的 `runs/` 或 `.local/`。不要把整台机器的技能目录、服务凭据或其他项目带进来。
+Python 3.10+、Blender 5.2 LTS。默认检查 PATH 和 Windows 常见安装位置，可设置环境变量 `BLENDER_EXE`。仓库自带技能，按任务选择。图像分析的额外 Python 包见技能目录。准备阶段不加载历史工程、本机模板、外部记忆或个人配置。
 
-本轮仓库不包含 Charakuru、商业扩展、旧生产脚本或线上生成服务。当前的 6 个 MIT 技能在 [版本锁](skills.lock.json) 中记录了来源与逐文件 SHA-256，作者许可在 [notices](notices/) 内。
+主分支管理输入、技能锁、运行工具和规范。每个实验使用新 ID，产物在 Git 忽略的 `runs/<ID>/` 内。手动发布时按授权另存实验分支和报告。不要把实验结果并回样例输入目录。
+
+维护者可单独运行 `python tools/prepare.py --files-only` 校验全部文件，`python tools/prepare.py --deep` 用一次性场景检查工具、参考文件和动作，`python -m unittest discover -s tests` 测试流程。维护检查独立于盲测，制作会话不提前执行。
