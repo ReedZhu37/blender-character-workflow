@@ -1,0 +1,62 @@
+{
+  "schema": "reference-plan/v1",
+  "character": "山路信使，靛蓝短外套，角色左肩一块可拆的黄铜肩甲。",
+  "assumptions": [
+    "肩甲下方的布面未露出，暂按右肩同款接缝补全。"
+  ],
+  "parts": {
+    "coat": {
+      "design": "靛蓝短外套，左右肩部各有一道横向接缝。",
+      "mesh": "衣身单独建模，接缝绘制。"
+    },
+    "guard": {
+      "design": "仅角色左肩，单块黄铜弧板，搭在袖山上方。",
+      "mesh": "独立硬表面件，需要可拆。"
+    }
+  },
+  "shots": [
+    {
+      "id": "wear.front",
+      "kind": "image",
+      "subject": "穿戴肩甲的外套",
+      "view": "正交正面，角色左肩在画面右侧。",
+      "purpose": "确认佩戴位置、肩甲轮廓和衣袖遮挡。",
+      "keep": [
+        "coat",
+        "guard"
+      ],
+      "remove": [],
+      "restore": "",
+      "refs": [
+        {
+          "from": "source",
+          "role": "外套颜色、黄铜造型与左右方位。"
+        }
+      ]
+    },
+    {
+      "id": "coat.clean",
+      "kind": "image",
+      "subject": "同一件无肩甲外套",
+      "view": "与佩戴图同尺度同构图的正面。",
+      "purpose": "检查换装时露出的左肩接缝。",
+      "keep": [
+        "coat"
+      ],
+      "remove": [
+        "guard"
+      ],
+      "restore": "按右肩结构连续补全靛蓝布面与接缝，保留衣袖原轮廓。",
+      "refs": [
+        {
+          "from": "wear.front",
+          "role": "对齐肩部、领口、袖口和画幅。"
+        },
+        {
+          "from": "source",
+          "role": "仅核对靛蓝布料颜色与接缝。"
+        }
+      ]
+    }
+  ]
+}

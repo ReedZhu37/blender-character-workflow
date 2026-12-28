@@ -1,0 +1,13 @@
+{
+  "plan_sha256": "3416f8a20313329c7a35d48354513f04a1009b1dfaa5afc8be6b28c24e8e4385",
+  "shots": {
+    "wear.front": {
+      "prompt": "Use Image 1 as the design reference. Show an orthographic front view of the courier's indigo jacket with a single curved brass guard on the wearer's left shoulder, on the viewer's right. Keep both sleeves, the hem and the neckline in frame. Keep the opposite shoulder bare of armor. Isolated garment with even diffuse light and a clear, clean outline.",
+      "aspect": "1:1"
+    },
+    "coat.clean": {
+      "prompt": "Match the exact front view, framing, seams and silhouette of the jacket in Image 1. Remove the brass guard on the wearer's left shoulder and reconstruct the continuous cloth and shoulder seam using the opposite shoulder for structure. Use Image 2 only for the original indigo fabric color and stitching. Keep both shoulders free of armor.",
+      "aspect": "1:1"
+    }
+  }
+}

@@ -1,8 +1,17 @@
-# Blender 角色建模实验
+# Blender 角色建模工作流
 
-在 Blender 中制作可编辑、能换装和播放动作的游戏角色。给定原画和可选三维参考，从图上独立判断结构，建模、展开 UV、绘制、装配并验收。工作区包括一个输入样例、仓库级技能和并行任务工具。
+从角色原画出发，制作可编辑、能换装和播放动作的 Blender 角色。**[按功能找工作流](modules/README.md)**，或直接打开[完整角色样例任务单](NIGHT_RUN.md)。
 
-## 从这里开始
+| 现在要做什么 | 从哪里开始 |
+|---|---|
+| 跑完整的游戏角色样例 | [原画独立重建](modules/03-reconstruction/) → [装配和换装](modules/10-assembly/) → [验收交付](modules/11-delivery/) |
+| 为自己的角色准备参考图 | [拆件与视图规划](modules/01-reference/) → [Comfy 画布](modules/02-comfy/) |
+| 修脸、做表情或接头发 | [九视图与模板拟合](modules/04-portrait/) 或 [日系无发头 R1](modules/05-anime-head/) → [发型](modules/06-hair/) |
+| 继续制作已有模型 | [身体、衣物与装备](modules/07-body-outfit/) · [UV 与材质](modules/08-materials/) · [骨架、蒙皮与动作](modules/09-rigging/) |
+
+样例实验只用两张原画做初判，冻结后才可观察粗模。九视图、模板拟合和直接使用 Tripo 头壳属于独立制作方案，按需在另一个工程使用。现有样例的输入、命令和技能锁保持独立。
+
+## 运行完整样例
 
 在全新目录中打开仓库。只向新会话提供下面这行任务。
 
@@ -32,4 +41,4 @@ Python 3.10+、Blender 5.2 LTS。默认检查 PATH 和 Windows 常见安装位�
 
 主分支管理输入、技能锁、运行工具和规范。每个实验使用新 ID，产物在 Git 忽略的 `runs/<ID>/` 内。手动发布时按授权另存实验分支和报告。不要把实验结果并回样例输入目录。
 
-维护者可单独运行 `python tools/prepare.py --files-only` 校验全部文件，`python tools/prepare.py --deep` 用一次性场景检查工具、参考文件和动作，`python -m unittest discover -s tests` 测试流程。维护检查独立于盲测，制作会话不提前执行。
+维护者可单独运行 `python tools/prepare.py --files-only` 校验样例资产和锁定技能，`python tools/prepare.py --deep` 用一次性场景检查工具、参考文件和动作，`python -m unittest discover -s tests` 测试流程。维护检查独立于盲测，制作会话不提前执行。
